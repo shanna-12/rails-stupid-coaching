@@ -8,3 +8,23 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+.btn-back{
+  text-decoration: none;
+}
+.coach-message{
+  background-color: rgb(248, 247, 191);
+  border-left: 5px solid rgb(150, 149, 149);
+  padding-left: 10px;
+}
+
+.btn-ask{
+  background-color: rgb(88, 76, 247);
+  border-radius: 10px;
+  padding: 10px;
+  color: white;
+}
+
+.user-message{
+  border-left: 5px solid rgb(150, 149, 149);
+  padding-left: 10px;
+}
